@@ -1,0 +1,28 @@
+body {
+    padding: auto;
+    margin: 50px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+h1{
+    color: blue;
+}  
+.tanggal {
+    color: gray;
+}
+p{
+    text-align:justify;
+}
+
+.kotak img{
+    width: 500px;
+    margin-right: 10px;
+ }
+
+.kotak p{
+    font-size: medium;
+}
+ 
+footer {
+    color: gray;
+}
